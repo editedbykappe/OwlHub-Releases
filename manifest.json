@@ -1,37 +1,32 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "4.2612.19",
-  "buildNumber": 173,
-  "publishedAt": "2026-11-29T22:27:01.069Z",
-  "releaseNotes": "Il Centro di Controllo mostra le impostazioni direttamente sotto il titolo del modulo. Le card delle singole preferenze restano separate e una linea leggera divide i moduli quando ne è presente più di uno. Rafforzata la separazione tra le build di sviluppo e quelle di distribuzione. Su iPhone, il blocco con Face ID scatta dopo cinque minuti di inattività. Tocchi e digitazione mantengono lo sblocco durante l’uso. Dopo la chiusura completa, OwlHub chiede di autenticarsi di nuovo se il blocco app è attivo. Su iOS, i pulsanti dei dialog hanno dimensioni più uniformi. Un pulsante su una riga usa tutta la larghezza disponibile. Su iOS, titolo e importo della Disponibilità Economica Complessiva sono centrati meglio. La preferenza DEC ripristina la prima pagina al rientro quando è attiva e ricorda l’ultima pagina selezionata quando è disattivata. Nell’editor Movement puoi cercare una categoria per nome, comprese quelle rinominate. Le box delle categorie e le relative icone occupano meno spazio anche nelle Impostazioni. Su Windows, l’elenco del selettore categorie scorre senza scrollbar visibile. Su iOS, le box del selettore Tracker riprendono le dimensioni di quelle nell’editor Movement. OwlSchedule conserva la versione 4.2610.1.",
+  "latestVersion": "4.2612.20",
+  "buildNumber": 174,
+  "publishedAt": "2026-11-29T23:40:45.344Z",
+  "releaseNotes": "Il titolo e la freccia restano allineati mentre si aprono le card degli aggiornamenti. I changelog lunghi scorrono fino all'ultima riga senza spostare l'elenco delle card. Su iPhone, i pulsanti delle finestre usano tutta la larghezza disponibile. I pulsanti affiancati si dividono lo spazio in parti uguali. OwlSchedule conserva la versione 4.2610.1.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.19.173/OwlHub-4.2612.19.173-Windows-Setup.exe",
-    "sha256": "a4870267d4a3ce5afaed0b67316b25c79a5ecfdf771807e6a5e919e6a35228be"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.174/OwlHub-4.2612.20.174-Windows-Setup.exe",
+    "sha256": "5a58712b0e3968292a845cadbd48481a97a87aab8ba6231006e5b039199ad32c"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.19.173/OwlHub-unsigned.ipa",
-    "sha256": "f3c31eb3b16d45f7bc5cd0f82fa8a5729d4cb3ed285fbbd87395203286c543e6"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.174/OwlHub-unsigned.ipa",
+    "sha256": "7a2a4255c365571cca7ed0fd022eb3ad01227041b71254b9cbb82b9372b0bc9e"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
     {
       "name": "OwlHub",
-      "version": "4.2612.19",
+      "version": "4.2612.20",
       "changes": [
-        "Il Centro di Controllo mostra le impostazioni direttamente sotto il titolo del modulo. Le card delle singole preferenze restano separate e una linea leggera divide i moduli quando ne è presente più di uno.",
-        "Rafforzata la separazione tra le build di sviluppo e quelle di distribuzione.",
-        "Su iPhone, il blocco con Face ID scatta dopo cinque minuti di inattività. Tocchi e digitazione mantengono lo sblocco durante l’uso. Dopo la chiusura completa, OwlHub chiede di autenticarsi di nuovo se il blocco app è attivo."
+        "Il titolo e la freccia restano allineati mentre si aprono le card degli aggiornamenti.",
+        "I changelog lunghi scorrono fino all'ultima riga senza spostare l'elenco delle card."
       ]
     },
     {
       "name": "OwlTracker",
-      "version": "4.2612.157",
+      "version": "4.2612.158",
       "changes": [
-        "Su iOS, i pulsanti dei dialog hanno dimensioni più uniformi. Un pulsante su una riga usa tutta la larghezza disponibile.",
-        "Su iOS, titolo e importo della Disponibilità Economica Complessiva sono centrati meglio. La preferenza DEC ripristina la prima pagina al rientro quando è attiva e ricorda l’ultima pagina selezionata quando è disattivata.",
-        "Nell’editor Movement puoi cercare una categoria per nome, comprese quelle rinominate. Le box delle categorie e le relative icone occupano meno spazio anche nelle Impostazioni.",
-        "Su Windows, l’elenco del selettore categorie scorre senza scrollbar visibile.",
-        "Su iOS, le box del selettore Tracker riprendono le dimensioni di quelle nell’editor Movement."
+        "Su iPhone, i pulsanti delle finestre usano tutta la larghezza disponibile. I pulsanti affiancati si dividono lo spazio in parti uguali."
       ]
     },
     {
