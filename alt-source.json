@@ -14,6 +14,16 @@
       "category": "finance",
       "versions": [
         {
+          "version": "4.2612.19",
+          "buildVersion": "173",
+          "date": "2026-11-29",
+          "localizedDescription": "Il Centro di Controllo mostra le impostazioni direttamente sotto il titolo del modulo. Le card delle singole preferenze restano separate e una linea leggera divide i moduli quando ne è presente più di uno. Rafforzata la separazione tra le build di sviluppo e quelle di distribuzione. Su iPhone, il blocco con Face ID scatta dopo cinque minuti di inattività. Tocchi e digitazione mantengono lo sblocco durante l’uso. Dopo la chiusura completa, OwlHub chiede di autenticarsi di nuovo se il blocco app è attivo. Su iOS, i pulsanti dei dialog hanno dimensioni più uniformi. Un pulsante su una riga usa tutta la larghezza disponibile. Su iOS, titolo e importo della Disponibilità Economica Complessiva sono centrati meglio. La preferenza DEC ripristina la prima pagina al rientro quando è attiva e ricorda l’ultima pagina selezionata quando è disattivata. Nell’editor Movement puoi cercare una categoria per nome, comprese quelle rinominate. Le box delle categorie e le relative icone occupano meno spazio anche nelle Impostazioni. Su Windows, l’elenco del selettore categorie scorre senza scrollbar visibile. Su iOS, le box del selettore Tracker riprendono le dimensioni di quelle nell’editor Movement. OwlSchedule conserva la versione 4.2610.1.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.19.173/OwlHub-unsigned.ipa",
+          "size": 12636805,
+          "sha256": "f3c31eb3b16d45f7bc5cd0f82fa8a5729d4cb3ed285fbbd87395203286c543e6",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "4.2611.18",
           "buildVersion": "172",
           "date": "2026-11-29",
