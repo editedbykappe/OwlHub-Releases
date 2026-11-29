@@ -1,38 +1,40 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "4.2611.17",
-  "buildNumber": 171,
-  "publishedAt": "2026-11-25T09:54:43.666Z",
-  "releaseNotes": "Il Centro di Controllo globale raccoglie le preferenze di OwlTracker e condivide le modifiche tra Windows e iOS con CDC V2. Il changelog è consultabile anche quando non ci sono aggiornamenti. Le card mostrano le versioni dei singoli moduli, mantengono dimensioni stabili da aperte e nascondono la barra di scorrimento. Su iOS, il profilo e le Impostazioni sono stati rifiniti. Su iOS, la Disponibilità Economica è più compatta. Le box TOTALE e PROFITTO sono ridimensionate, con nuovi indicatori e accesso all’andamento mensile. Home e Statistiche hanno spaziature riviste e transizioni più stabili per i controlli condivisi. Su Windows la DEC è nascosta nella tab Tracker. Il pulsante per tornare alle ultime Movement e il pulsante Ricerca hanno dimensioni riviste. Su iOS sono stati rifiniti anche i filtri della ricerca. Il riepilogo annuale mostra cinque mesi sui viewport compatibili, apre sul mese selezionato e lo evidenzia. Titoli e importi sono più leggibili e la barra di scorrimento è nascosta. Su iOS, le Impostazioni usano lo scorrimento elastico e il profilo ha spaziature riviste. È stato corretto il layout quando è attivo il movimento ridotto ed è presente l’avviso «SINCRONIZZAZIONE IN CORSO». Le preferenze del Centro di Controllo si sincronizzano tra dispositivi, con un intervallo di attesa indipendente per ogni voce. Se una preferenza legacy diverge dal server, OwlTracker mostra entrambi i valori e chiede una scelta prima di sincronizzarla. OwlSchedule conserva la versione 4.2610.1.",
+  "latestVersion": "4.2611.18",
+  "buildNumber": 172,
+  "publishedAt": "2026-11-29T15:30:31.485Z",
+  "releaseNotes": "Su Windows, OwlHub recupera meglio la sessione quando torna in primo piano. Il Centro di Controllo si apre subito, mentre carica le preferenze. Le preferenze si sincronizzano automaticamente. Le opzioni di riconciliazione manuale sono state rimosse. I changelog si espandono con più spazio per le note e scorrono indipendentemente dal resto della finestra. La Ricerca ha una nuova disposizione e raccoglie tutti i filtri in un unico pannello. Puoi selezionare più categorie e filtrare per tipo di movimento e per data. Nei periodi personalizzati puoi modificare separatamente la data iniziale e quella finale. I filtri attivi sono evidenziati. I risultati mostrano importi con segno e le entrate in verde. Il tipo di pagamento è stato rimosso dall’editor e dal dettaglio dei movimenti. Sono state rifinite le icone della ricerca, dei filtri e del ritorno agli ultimi movimenti. Su iOS, le azioni nelle finestre di dialogo hanno pulsanti più compatti e la Disponibilità Economica ha una disposizione più leggibile. Nella scheda Tracker la Disponibilità Economica si nasconde e i controlli condivisi si spostano con la transizione. Nelle Statistiche, «VEDI RIASSUNTO» segue i totali annuali. Sono state riviste anche le spaziature e la separazione del riepilogo. OwlSchedule conserva la versione 4.2610.1.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2611.17.171/OwlHub-4.2611.17.171-Windows-Setup.exe",
-    "sha256": "2c4db2d4274e77fb5607bca654170a68a3f2129aebfa3dbb81ef7dd8050728e0"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2611.18.172/OwlHub-4.2611.18.172-Windows-Setup.exe",
+    "sha256": "5de213f52450d2b13ee4773b147059a3228517ecc3ae74601f35ee4e765e2a88"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2611.17.171/OwlHub-unsigned.ipa",
-    "sha256": "02dc12dbbb9a37ddba37b59d7b095857cde13e1de60559fcd475ea86ef6ea6c5"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2611.18.172/OwlHub-unsigned.ipa",
+    "sha256": "83a042374be8926646f5eaae27873020485ad699052c17506cb5be36627a0a14"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
     {
       "name": "OwlHub",
-      "version": "4.2611.17",
+      "version": "4.2611.18",
       "changes": [
-        "Il Centro di Controllo globale raccoglie le preferenze di OwlTracker e condivide le modifiche tra Windows e iOS con CDC V2.",
-        "Il changelog è consultabile anche quando non ci sono aggiornamenti. Le card mostrano le versioni dei singoli moduli, mantengono dimensioni stabili da aperte e nascondono la barra di scorrimento.",
-        "Su iOS, il profilo e le Impostazioni sono stati rifiniti."
+        "Su Windows, OwlHub recupera meglio la sessione quando torna in primo piano.",
+        "Il Centro di Controllo si apre subito, mentre carica le preferenze.",
+        "Le preferenze si sincronizzano automaticamente. Le opzioni di riconciliazione manuale sono state rimosse.",
+        "I changelog si espandono con più spazio per le note e scorrono indipendentemente dal resto della finestra."
       ]
     },
     {
       "name": "OwlTracker",
-      "version": "4.2611.155",
+      "version": "4.2611.156",
       "changes": [
-        "Su iOS, la Disponibilità Economica è più compatta. Le box TOTALE e PROFITTO sono ridimensionate, con nuovi indicatori e accesso all’andamento mensile.",
-        "Home e Statistiche hanno spaziature riviste e transizioni più stabili per i controlli condivisi. Su Windows la DEC è nascosta nella tab Tracker.",
-        "Il pulsante per tornare alle ultime Movement e il pulsante Ricerca hanno dimensioni riviste. Su iOS sono stati rifiniti anche i filtri della ricerca.",
-        "Il riepilogo annuale mostra cinque mesi sui viewport compatibili, apre sul mese selezionato e lo evidenzia. Titoli e importi sono più leggibili e la barra di scorrimento è nascosta.",
-        "Su iOS, le Impostazioni usano lo scorrimento elastico e il profilo ha spaziature riviste. È stato corretto il layout quando è attivo il movimento ridotto ed è presente l’avviso «SINCRONIZZAZIONE IN CORSO».",
-        "Le preferenze del Centro di Controllo si sincronizzano tra dispositivi, con un intervallo di attesa indipendente per ogni voce. Se una preferenza legacy diverge dal server, OwlTracker mostra entrambi i valori e chiede una scelta prima di sincronizzarla."
+        "La Ricerca ha una nuova disposizione e raccoglie tutti i filtri in un unico pannello.",
+        "Puoi selezionare più categorie e filtrare per tipo di movimento e per data. Nei periodi personalizzati puoi modificare separatamente la data iniziale e quella finale.",
+        "I filtri attivi sono evidenziati. I risultati mostrano importi con segno e le entrate in verde.",
+        "Il tipo di pagamento è stato rimosso dall’editor e dal dettaglio dei movimenti.",
+        "Sono state rifinite le icone della ricerca, dei filtri e del ritorno agli ultimi movimenti.",
+        "Su iOS, le azioni nelle finestre di dialogo hanno pulsanti più compatti e la Disponibilità Economica ha una disposizione più leggibile. Nella scheda Tracker la Disponibilità Economica si nasconde e i controlli condivisi si spostano con la transizione.",
+        "Nelle Statistiche, «VEDI RIASSUNTO» segue i totali annuali. Sono state riviste anche le spaziature e la separazione del riepilogo."
       ]
     },
     {
