@@ -14,6 +14,16 @@
       "category": "finance",
       "versions": [
         {
+          "version": "4.2611.18",
+          "buildVersion": "172",
+          "date": "2026-11-29",
+          "localizedDescription": "Su Windows, OwlHub recupera meglio la sessione quando torna in primo piano. Il Centro di Controllo si apre subito, mentre carica le preferenze. Le preferenze si sincronizzano automaticamente. Le opzioni di riconciliazione manuale sono state rimosse. I changelog si espandono con più spazio per le note e scorrono indipendentemente dal resto della finestra. La Ricerca ha una nuova disposizione e raccoglie tutti i filtri in un unico pannello. Puoi selezionare più categorie e filtrare per tipo di movimento e per data. Nei periodi personalizzati puoi modificare separatamente la data iniziale e quella finale. I filtri attivi sono evidenziati. I risultati mostrano importi con segno e le entrate in verde. Il tipo di pagamento è stato rimosso dall’editor e dal dettaglio dei movimenti. Sono state rifinite le icone della ricerca, dei filtri e del ritorno agli ultimi movimenti. Su iOS, le azioni nelle finestre di dialogo hanno pulsanti più compatti e la Disponibilità Economica ha una disposizione più leggibile. Nella scheda Tracker la Disponibilità Economica si nasconde e i controlli condivisi si spostano con la transizione. Nelle Statistiche, «VEDI RIASSUNTO» segue i totali annuali. Sono state riviste anche le spaziature e la separazione del riepilogo. OwlSchedule conserva la versione 4.2610.1.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2611.18.172/OwlHub-unsigned.ipa",
+          "size": 12846283,
+          "sha256": "83a042374be8926646f5eaae27873020485ad699052c17506cb5be36627a0a14",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "4.2611.17",
           "buildVersion": "171",
           "date": "2026-11-25",
