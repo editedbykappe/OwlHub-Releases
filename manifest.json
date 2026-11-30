@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 174,
-  "publishedAt": "2026-11-29T23:40:45.344Z",
-  "releaseNotes": "Il titolo e la freccia restano allineati mentre si aprono le card degli aggiornamenti. I changelog lunghi scorrono fino all'ultima riga senza spostare l'elenco delle card. Su iPhone, i pulsanti delle finestre usano tutta la larghezza disponibile. I pulsanti affiancati si dividono lo spazio in parti uguali. OwlSchedule conserva la versione 4.2610.1.",
+  "buildNumber": 175,
+  "publishedAt": "2026-11-30T11:44:06.627Z",
+  "releaseNotes": "Su iPhone, le Impostazioni restano visibili dietro la conferma del logout. Su iPhone, i pulsanti nelle finestre delle Impostazioni hanno dimensioni uniformi. Nella finestra Backup, le azioni si chiamano CARICA ed ESEGUI. Su iPhone i pulsanti sono più compatti. Su iPhone, le tre opzioni di ordinamento delle categorie hanno la stessa dimensione, con testo più marcato e frecce centrate. OwlSchedule conserva la versione 4.2610.1.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.174/OwlHub-4.2612.20.174-Windows-Setup.exe",
-    "sha256": "5a58712b0e3968292a845cadbd48481a97a87aab8ba6231006e5b039199ad32c"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.175/OwlHub-4.2612.20.175-Windows-Setup.exe",
+    "sha256": "0edbdb1516a510ad35d7a6b0c28c7a69be36d4dee72840199acdf6b0575d7bc3"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.174/OwlHub-unsigned.ipa",
-    "sha256": "7a2a4255c365571cca7ed0fd022eb3ad01227041b71254b9cbb82b9372b0bc9e"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.175/OwlHub-unsigned.ipa",
+    "sha256": "1235bbc5ae792cfa7e5590dd27f36995beffd47cfc5c30e6673f6a0e7ff4c6e1"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,15 +18,16 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Il titolo e la freccia restano allineati mentre si aprono le card degli aggiornamenti.",
-        "I changelog lunghi scorrono fino all'ultima riga senza spostare l'elenco delle card."
+        "Su iPhone, le Impostazioni restano visibili dietro la conferma del logout.",
+        "Su iPhone, i pulsanti nelle finestre delle Impostazioni hanno dimensioni uniformi."
       ]
     },
     {
       "name": "OwlTracker",
       "version": "4.2612.158",
       "changes": [
-        "Su iPhone, i pulsanti delle finestre usano tutta la larghezza disponibile. I pulsanti affiancati si dividono lo spazio in parti uguali."
+        "Nella finestra Backup, le azioni si chiamano CARICA ed ESEGUI. Su iPhone i pulsanti sono più compatti.",
+        "Su iPhone, le tre opzioni di ordinamento delle categorie hanno la stessa dimensione, con testo più marcato e frecce centrate."
       ]
     },
     {
