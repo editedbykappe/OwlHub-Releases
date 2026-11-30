@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 175,
-  "publishedAt": "2026-11-30T11:44:06.627Z",
-  "releaseNotes": "Su iPhone, le Impostazioni restano visibili dietro la conferma del logout. Su iPhone, i pulsanti nelle finestre delle Impostazioni hanno dimensioni uniformi. Nella finestra Backup, le azioni si chiamano CARICA ed ESEGUI. Su iPhone i pulsanti sono più compatti. Su iPhone, le tre opzioni di ordinamento delle categorie hanno la stessa dimensione, con testo più marcato e frecce centrate. OwlSchedule conserva la versione 4.2610.1.",
+  "buildNumber": 176,
+  "publishedAt": "2026-11-30T14:06:57.390Z",
+  "releaseNotes": "Corretta la transizione indesiderata all’apertura delle impostazioni del blocco app con Face ID su iOS.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.175/OwlHub-4.2612.20.175-Windows-Setup.exe",
-    "sha256": "0edbdb1516a510ad35d7a6b0c28c7a69be36d4dee72840199acdf6b0575d7bc3"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.176/OwlHub-4.2612.20.176-Windows-Setup.exe",
+    "sha256": "16d6db75235b1d7c84d32dfcd771da87f7ba1e186c2f83e469f1f78b402dcb77"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.175/OwlHub-unsigned.ipa",
-    "sha256": "1235bbc5ae792cfa7e5590dd27f36995beffd47cfc5c30e6673f6a0e7ff4c6e1"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.176/OwlHub-unsigned.ipa",
+    "sha256": "a1230a5d9161c938d56fe0e2f73cf5d0006f0ca45922d0620c6052dc3ee1ff48"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,23 +18,7 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Su iPhone, le Impostazioni restano visibili dietro la conferma del logout.",
-        "Su iPhone, i pulsanti nelle finestre delle Impostazioni hanno dimensioni uniformi."
-      ]
-    },
-    {
-      "name": "OwlTracker",
-      "version": "4.2612.158",
-      "changes": [
-        "Nella finestra Backup, le azioni si chiamano CARICA ed ESEGUI. Su iPhone i pulsanti sono più compatti.",
-        "Su iPhone, le tre opzioni di ordinamento delle categorie hanno la stessa dimensione, con testo più marcato e frecce centrate."
-      ]
-    },
-    {
-      "name": "OwlSchedule",
-      "version": "4.2610.1",
-      "changes": [
-        "Versione funzionale invariata."
+        "Corretta la transizione indesiderata all’apertura delle impostazioni del blocco app con Face ID su iOS."
       ]
     }
   ]
