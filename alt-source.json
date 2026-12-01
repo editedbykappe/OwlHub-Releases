@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "178",
+          "date": "2026-12-01",
+          "localizedDescription": "- Introdotto il periodo personalizzato nelle statistiche delle singole categorie.\n- Aggiunte le opzioni Ultimo anno, Ultimi 6 mesi, Ultimi 3 mesi, Ultimo mese e Intervallo personalizzato.\n- Il periodo si può configurare e modificare direttamente dal grafico.\n- Uniformato l’ordinamento delle categorie in tutti i menu di selezione.\n- Estesa la ricerca delle categorie a tutti i selettori.\n- Uniformate e ampliate le card delle categorie.\n- Il campo di ricerca e le azioni inferiori restano fissi durante il filtraggio.\n- Ridotta la spaziatura tra le lettere nei titoli degli andamenti su iOS.\n- Estesa la dock iOS a cinque icone, con accesso diretto a Ricerca e Profilo.\n- Spostato l’indicatore verde degli aggiornamenti sull’icona Profilo della dock iOS.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.178/OwlHub-unsigned.ipa",
+          "size": 12640616,
+          "sha256": "636300d5321531fe00facc11e746dcca6eebb4e11c2f3f4ee37b806d1659bd79",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "177",
           "date": "2026-12-01",
           "localizedDescription": "Corretta la gestione della navigazione su iOS. Il modulo aperto rimane attivo durante permanenze in background fino a cinque minuti.",
