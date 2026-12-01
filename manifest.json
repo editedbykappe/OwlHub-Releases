@@ -1,24 +1,33 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 177,
-  "publishedAt": "2026-12-01T11:50:37.900Z",
-  "releaseNotes": "Corretta la gestione della navigazione su iOS. Il modulo aperto rimane attivo durante permanenze in background fino a cinque minuti.",
+  "buildNumber": 178,
+  "publishedAt": "2026-12-01T16:37:02.915Z",
+  "releaseNotes": "- Introdotto il periodo personalizzato nelle statistiche delle singole categorie.\n- Aggiunte le opzioni Ultimo anno, Ultimi 6 mesi, Ultimi 3 mesi, Ultimo mese e Intervallo personalizzato.\n- Il periodo si può configurare e modificare direttamente dal grafico.\n- Uniformato l’ordinamento delle categorie in tutti i menu di selezione.\n- Estesa la ricerca delle categorie a tutti i selettori.\n- Uniformate e ampliate le card delle categorie.\n- Il campo di ricerca e le azioni inferiori restano fissi durante il filtraggio.\n- Ridotta la spaziatura tra le lettere nei titoli degli andamenti su iOS.\n- Estesa la dock iOS a cinque icone, con accesso diretto a Ricerca e Profilo.\n- Spostato l’indicatore verde degli aggiornamenti sull’icona Profilo della dock iOS.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.177/OwlHub-4.2612.20.177-Windows-Setup.exe",
-    "sha256": "e8261fd456ac4aaa4c1d7afb1a512dfc0e1a76caca7c263212189319b39fd719"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.178/OwlHub-4.2612.20.178-Windows-Setup.exe",
+    "sha256": "6703a57a5a709082085b7924ce5183799652dade07eb04fa72dd08257a1a4cee"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.177/OwlHub-unsigned.ipa",
-    "sha256": "e48dc0b10004a3121862b16632f69f1c277fbb3a796877b75a1a34f07f7ecfbe"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.178/OwlHub-unsigned.ipa",
+    "sha256": "636300d5321531fe00facc11e746dcca6eebb4e11c2f3f4ee37b806d1659bd79"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
     {
-      "name": "OwlHub",
-      "version": "4.2612.20",
+      "name": "OwlTracker",
+      "version": "4.2612.159",
       "changes": [
-        "Corretta la gestione della navigazione su iOS. Il modulo aperto rimane attivo durante permanenze in background fino a cinque minuti."
+        "Introdotto il periodo personalizzato nelle statistiche delle singole categorie.",
+        "Aggiunte le opzioni Ultimo anno, Ultimi 6 mesi, Ultimi 3 mesi, Ultimo mese e Intervallo personalizzato.",
+        "Il periodo si può configurare e modificare direttamente dal grafico.",
+        "Uniformato l’ordinamento delle categorie in tutti i menu di selezione.",
+        "Estesa la ricerca delle categorie a tutti i selettori.",
+        "Uniformate e ampliate le card delle categorie.",
+        "Il campo di ricerca e le azioni inferiori restano fissi durante il filtraggio.",
+        "Ridotta la spaziatura tra le lettere nei titoli degli andamenti su iOS.",
+        "Estesa la dock iOS a cinque icone, con accesso diretto a Ricerca e Profilo.",
+        "Spostato l’indicatore verde degli aggiornamenti sull’icona Profilo della dock iOS."
       ]
     }
   ]
