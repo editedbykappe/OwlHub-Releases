@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "181",
+          "date": "2026-12-02",
+          "localizedDescription": "- Uniformata la trasparenza dell'icona Profilo alle altre icone inattive della dock su iOS.\n- Corretta la permanenza dell'avviso RIPROVA SINCRONIZZAZIONE dopo il ripristino dell'allineamento dei dati.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.181/OwlHub-unsigned.ipa",
+          "size": 12648645,
+          "sha256": "ccc980e9d7d5184d3ef544c8dc8760f36231deeb6f5387f236db3c19aaf139f5",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "180",
           "date": "2026-12-01",
           "localizedDescription": "- Rimossa la cornice dell'icona Profilo nella dock di OwlTracker su iOS.\n- Corretta la visualizzazione del pallino arancione durante i controlli CDC.\n- Migliorata la visualizzazione dello stato di sincronizzazione nelle Impostazioni iOS, distinguendo le operazioni finanziarie effettive dai controlli periodici.",
