@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "179",
+          "date": "2026-12-01",
+          "localizedDescription": "- Uniformata la trasparenza dell'icona Ricerca nella dock iOS.\n- Rimossa la precedente box account superiore su iOS.\n- Aggiunta la navigazione tra Statistiche, Home e Tracker tenendo premuto e trascinando il dito sulla dock iOS.\n- Preservato l'accesso tramite tap a Ricerca e Profilo.\n- Ripristinata la larghezza precedente delle box delle categorie su iOS.\n- Migliorata la stabilità delle transizioni e la conservazione della posizione di scroll su iOS.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.179/OwlHub-unsigned.ipa",
+          "size": 12641672,
+          "sha256": "a83079786da01abcedc160855bb23e70711d0d5268e054725b3bac90d5229c51",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "178",
           "date": "2026-12-01",
           "localizedDescription": "- Introdotto il periodo personalizzato nelle statistiche delle singole categorie.\n- Aggiunte le opzioni Ultimo anno, Ultimi 6 mesi, Ultimi 3 mesi, Ultimo mese e Intervallo personalizzato.\n- Il periodo si può configurare e modificare direttamente dal grafico.\n- Uniformato l’ordinamento delle categorie in tutti i menu di selezione.\n- Estesa la ricerca delle categorie a tutti i selettori.\n- Uniformate e ampliate le card delle categorie.\n- Il campo di ricerca e le azioni inferiori restano fissi durante il filtraggio.\n- Ridotta la spaziatura tra le lettere nei titoli degli andamenti su iOS.\n- Estesa la dock iOS a cinque icone, con accesso diretto a Ricerca e Profilo.\n- Spostato l’indicatore verde degli aggiornamenti sull’icona Profilo della dock iOS.",
