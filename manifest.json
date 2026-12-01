@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 179,
-  "publishedAt": "2026-12-01T20:05:52.927Z",
-  "releaseNotes": "- Uniformata la trasparenza dell'icona Ricerca nella dock iOS.\n- Rimossa la precedente box account superiore su iOS.\n- Aggiunta la navigazione tra Statistiche, Home e Tracker tenendo premuto e trascinando il dito sulla dock iOS.\n- Preservato l'accesso tramite tap a Ricerca e Profilo.\n- Ripristinata la larghezza precedente delle box delle categorie su iOS.\n- Migliorata la stabilità delle transizioni e la conservazione della posizione di scroll su iOS.",
+  "buildNumber": 180,
+  "publishedAt": "2026-12-01T22:19:03.019Z",
+  "releaseNotes": "- Rimossa la cornice dell'icona Profilo nella dock di OwlTracker su iOS.\n- Corretta la visualizzazione del pallino arancione durante i controlli CDC.\n- Migliorata la visualizzazione dello stato di sincronizzazione nelle Impostazioni iOS, distinguendo le operazioni finanziarie effettive dai controlli periodici.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.179/OwlHub-4.2612.20.179-Windows-Setup.exe",
-    "sha256": "f930e10f7553ec4d0e245018db494fbde8a63c47847414e7d9575714aa2725a4"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.180/OwlHub-4.2612.20.180-Windows-Setup.exe",
+    "sha256": "42fbd65d1349d9dbef8f6a68abdcdc33566285b7d1ca2e42c7caa1c490f0118c"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.179/OwlHub-unsigned.ipa",
-    "sha256": "a83079786da01abcedc160855bb23e70711d0d5268e054725b3bac90d5229c51"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.180/OwlHub-unsigned.ipa",
+    "sha256": "2ae74143e854c0baa234b2be98c801b49073c1fac4e6bbb1e8496990c2739ac7"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,12 +18,9 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Uniformata la trasparenza dell'icona Ricerca nella dock iOS.",
-        "Rimossa la precedente box account superiore su iOS.",
-        "Aggiunta la navigazione tra Statistiche, Home e Tracker tenendo premuto e trascinando il dito sulla dock iOS.",
-        "Preservato l'accesso tramite tap a Ricerca e Profilo.",
-        "Ripristinata la larghezza precedente delle box delle categorie su iOS.",
-        "Migliorata la stabilità delle transizioni e la conservazione della posizione di scroll su iOS."
+        "Rimossa la cornice dell'icona Profilo nella dock di OwlTracker su iOS.",
+        "Corretta la visualizzazione del pallino arancione durante i controlli CDC.",
+        "Migliorata la visualizzazione dello stato di sincronizzazione nelle Impostazioni iOS, distinguendo le operazioni finanziarie effettive dai controlli periodici."
       ]
     }
   ]
