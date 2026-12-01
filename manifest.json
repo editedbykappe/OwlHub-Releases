@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 176,
-  "publishedAt": "2026-11-30T14:06:57.390Z",
-  "releaseNotes": "Corretta la transizione indesiderata all’apertura delle impostazioni del blocco app con Face ID su iOS.",
+  "buildNumber": 177,
+  "publishedAt": "2026-12-01T11:50:37.900Z",
+  "releaseNotes": "Corretta la gestione della navigazione su iOS. Il modulo aperto rimane attivo durante permanenze in background fino a cinque minuti.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.176/OwlHub-4.2612.20.176-Windows-Setup.exe",
-    "sha256": "16d6db75235b1d7c84d32dfcd771da87f7ba1e186c2f83e469f1f78b402dcb77"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.177/OwlHub-4.2612.20.177-Windows-Setup.exe",
+    "sha256": "e8261fd456ac4aaa4c1d7afb1a512dfc0e1a76caca7c263212189319b39fd719"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.176/OwlHub-unsigned.ipa",
-    "sha256": "a1230a5d9161c938d56fe0e2f73cf5d0006f0ca45922d0620c6052dc3ee1ff48"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.177/OwlHub-unsigned.ipa",
+    "sha256": "e48dc0b10004a3121862b16632f69f1c277fbb3a796877b75a1a34f07f7ecfbe"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,7 +18,7 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Corretta la transizione indesiderata all’apertura delle impostazioni del blocco app con Face ID su iOS."
+        "Corretta la gestione della navigazione su iOS. Il modulo aperto rimane attivo durante permanenze in background fino a cinque minuti."
       ]
     }
   ]
