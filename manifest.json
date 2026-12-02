@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 181,
-  "publishedAt": "2026-12-01T23:58:48.466Z",
-  "releaseNotes": "- Uniformata la trasparenza dell'icona Profilo alle altre icone inattive della dock su iOS.\n- Corretta la permanenza dell'avviso RIPROVA SINCRONIZZAZIONE dopo il ripristino dell'allineamento dei dati.",
+  "buildNumber": 182,
+  "publishedAt": "2026-12-02T09:46:25.628Z",
+  "releaseNotes": "- Corretto l’avviso di sincronizzazione quando un archivio già sincronizzato conserva il precedente stato di caricamento iniziale.\n- Aggiunti i dettagli locali di sincronizzazione tramite pressione prolungata sull’avviso nelle Impostazioni di OwlTracker su iPhone.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.181/OwlHub-4.2612.20.181-Windows-Setup.exe",
-    "sha256": "7478f4f555b7b9e21382945c47fa4729c9a6f4dd7e6aab35fa74a93508936f7d"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.182/OwlHub-4.2612.20.182-Windows-Setup.exe",
+    "sha256": "0858484f2ccdd5b973cea2f224e962b9b196fe5e2774aabd2108627c7ce45165"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.181/OwlHub-unsigned.ipa",
-    "sha256": "ccc980e9d7d5184d3ef544c8dc8760f36231deeb6f5387f236db3c19aaf139f5"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.182/OwlHub-unsigned.ipa",
+    "sha256": "e813ade7ffd06d3e5510a7166838e396b4c874f35710ad3899ec5bd526a6b27a"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,8 +18,8 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Uniformata la trasparenza dell'icona Profilo alle altre icone inattive della dock su iOS.",
-        "Corretta la permanenza dell'avviso RIPROVA SINCRONIZZAZIONE dopo il ripristino dell'allineamento dei dati."
+        "Corretto l’avviso di sincronizzazione quando un archivio già sincronizzato conserva il precedente stato di caricamento iniziale.",
+        "Aggiunti i dettagli locali di sincronizzazione tramite pressione prolungata sull’avviso nelle Impostazioni di OwlTracker su iPhone."
       ]
     }
   ]
