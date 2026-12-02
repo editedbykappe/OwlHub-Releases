@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 182,
-  "publishedAt": "2026-12-02T09:46:25.628Z",
-  "releaseNotes": "- Corretto l’avviso di sincronizzazione quando un archivio già sincronizzato conserva il precedente stato di caricamento iniziale.\n- Aggiunti i dettagli locali di sincronizzazione tramite pressione prolungata sull’avviso nelle Impostazioni di OwlTracker su iPhone.",
+  "buildNumber": 184,
+  "publishedAt": "2026-12-02T17:14:53.220Z",
+  "releaseNotes": "- Estesa la diagnostica locale dei conflitti di sincronizzazione finanziaria, accessibile tramite pressione prolungata della card RIPROVA SINCRONIZZAZIONE.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.182/OwlHub-4.2612.20.182-Windows-Setup.exe",
-    "sha256": "0858484f2ccdd5b973cea2f224e962b9b196fe5e2774aabd2108627c7ce45165"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.184/OwlHub-4.2612.20.184-Windows-Setup.exe",
+    "sha256": "cbcc3b76827c51c36c33b8d7762a4b4d644c34dded9379a5e7ba7bb9d5454e1c"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.182/OwlHub-unsigned.ipa",
-    "sha256": "e813ade7ffd06d3e5510a7166838e396b4c874f35710ad3899ec5bd526a6b27a"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.184/OwlHub-unsigned.ipa",
+    "sha256": "2505f04fff6d617bf57fb835258b9a365afbbe92ea27a46e93960cd19e6596f9"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,8 +18,7 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Corretto l’avviso di sincronizzazione quando un archivio già sincronizzato conserva il precedente stato di caricamento iniziale.",
-        "Aggiunti i dettagli locali di sincronizzazione tramite pressione prolungata sull’avviso nelle Impostazioni di OwlTracker su iPhone."
+        "Estesa la diagnostica locale dei conflitti di sincronizzazione finanziaria, accessibile tramite pressione prolungata della card RIPROVA SINCRONIZZAZIONE."
       ]
     }
   ]
