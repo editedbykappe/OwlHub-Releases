@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 180,
-  "publishedAt": "2026-12-01T22:19:03.019Z",
-  "releaseNotes": "- Rimossa la cornice dell'icona Profilo nella dock di OwlTracker su iOS.\n- Corretta la visualizzazione del pallino arancione durante i controlli CDC.\n- Migliorata la visualizzazione dello stato di sincronizzazione nelle Impostazioni iOS, distinguendo le operazioni finanziarie effettive dai controlli periodici.",
+  "buildNumber": 181,
+  "publishedAt": "2026-12-01T23:58:48.466Z",
+  "releaseNotes": "- Uniformata la trasparenza dell'icona Profilo alle altre icone inattive della dock su iOS.\n- Corretta la permanenza dell'avviso RIPROVA SINCRONIZZAZIONE dopo il ripristino dell'allineamento dei dati.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.180/OwlHub-4.2612.20.180-Windows-Setup.exe",
-    "sha256": "42fbd65d1349d9dbef8f6a68abdcdc33566285b7d1ca2e42c7caa1c490f0118c"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.181/OwlHub-4.2612.20.181-Windows-Setup.exe",
+    "sha256": "7478f4f555b7b9e21382945c47fa4729c9a6f4dd7e6aab35fa74a93508936f7d"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.180/OwlHub-unsigned.ipa",
-    "sha256": "2ae74143e854c0baa234b2be98c801b49073c1fac4e6bbb1e8496990c2739ac7"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.181/OwlHub-unsigned.ipa",
+    "sha256": "ccc980e9d7d5184d3ef544c8dc8760f36231deeb6f5387f236db3c19aaf139f5"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,9 +18,8 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Rimossa la cornice dell'icona Profilo nella dock di OwlTracker su iOS.",
-        "Corretta la visualizzazione del pallino arancione durante i controlli CDC.",
-        "Migliorata la visualizzazione dello stato di sincronizzazione nelle Impostazioni iOS, distinguendo le operazioni finanziarie effettive dai controlli periodici."
+        "Uniformata la trasparenza dell'icona Profilo alle altre icone inattive della dock su iOS.",
+        "Corretta la permanenza dell'avviso RIPROVA SINCRONIZZAZIONE dopo il ripristino dell'allineamento dei dati."
       ]
     }
   ]
