@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "184",
+          "date": "2026-12-02",
+          "localizedDescription": "- Estesa la diagnostica locale dei conflitti di sincronizzazione finanziaria, accessibile tramite pressione prolungata della card RIPROVA SINCRONIZZAZIONE.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.184/OwlHub-unsigned.ipa",
+          "size": 12664817,
+          "sha256": "2505f04fff6d617bf57fb835258b9a365afbbe92ea27a46e93960cd19e6596f9",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "182",
           "date": "2026-12-02",
           "localizedDescription": "- Corretto l’avviso di sincronizzazione quando un archivio già sincronizzato conserva il precedente stato di caricamento iniziale.\n- Aggiunti i dettagli locali di sincronizzazione tramite pressione prolungata sull’avviso nelle Impostazioni di OwlTracker su iPhone.",
