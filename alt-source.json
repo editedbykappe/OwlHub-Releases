@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "182",
+          "date": "2026-12-02",
+          "localizedDescription": "- Corretto l’avviso di sincronizzazione quando un archivio già sincronizzato conserva il precedente stato di caricamento iniziale.\n- Aggiunti i dettagli locali di sincronizzazione tramite pressione prolungata sull’avviso nelle Impostazioni di OwlTracker su iPhone.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.182/OwlHub-unsigned.ipa",
+          "size": 12661158,
+          "sha256": "e813ade7ffd06d3e5510a7166838e396b4c874f35710ad3899ec5bd526a6b27a",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "181",
           "date": "2026-12-02",
           "localizedDescription": "- Uniformata la trasparenza dell'icona Profilo alle altre icone inattive della dock su iOS.\n- Corretta la permanenza dell'avviso RIPROVA SINCRONIZZAZIONE dopo il ripristino dell'allineamento dei dati.",
