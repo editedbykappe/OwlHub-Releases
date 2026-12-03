@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 184,
-  "publishedAt": "2026-12-02T17:14:53.220Z",
-  "releaseNotes": "- Estesa la diagnostica locale dei conflitti di sincronizzazione finanziaria, accessibile tramite pressione prolungata della card RIPROVA SINCRONIZZAZIONE.",
+  "buildNumber": 185,
+  "publishedAt": "2026-12-03T20:17:43.637Z",
+  "releaseNotes": "- Migliorata la gestione dei conflitti quando più dispositivi modificano gli stessi dati.\n- Su iOS puoi esaminare le modifiche locali e cloud, vedere l’effetto della scelta sul saldo e confermare o annullare la risoluzione.\n- Le modifiche effettuate offline vengono conservate anche quando la conferma di un’operazione precedente arriva in ritardo.\n- Migliorato il recupero degli stati finanziari incoerenti. Quando occorre una scelta, OwlTracker mostra le modifiche proposte.\n- Rafforzati i controlli sulle modifiche concorrenti per proteggere saldi, movimenti e operazioni ancora da sincronizzare.\n- Migliorata l’affidabilità della sincronizzazione Windows nella riapertura di un archivio dopo una transazione annullata.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.184/OwlHub-4.2612.20.184-Windows-Setup.exe",
-    "sha256": "cbcc3b76827c51c36c33b8d7762a4b4d644c34dded9379a5e7ba7bb9d5454e1c"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.185/OwlHub-4.2612.20.185-Windows-Setup.exe",
+    "sha256": "12eda54f80fb00c63637ec12b1e5a0ab93b8caa34dbcbafd06045998a2ddd577"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.184/OwlHub-unsigned.ipa",
-    "sha256": "2505f04fff6d617bf57fb835258b9a365afbbe92ea27a46e93960cd19e6596f9"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.185/OwlHub-unsigned.ipa",
+    "sha256": "bc61126472a70a1777250b624aba67b99b01a447787181082e7435a3d372ca6c"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,7 +18,12 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Estesa la diagnostica locale dei conflitti di sincronizzazione finanziaria, accessibile tramite pressione prolungata della card RIPROVA SINCRONIZZAZIONE."
+        "Migliorata la gestione dei conflitti quando più dispositivi modificano gli stessi dati.",
+        "Su iOS puoi esaminare le modifiche locali e cloud, vedere l’effetto della scelta sul saldo e confermare o annullare la risoluzione.",
+        "Le modifiche effettuate offline vengono conservate anche quando la conferma di un’operazione precedente arriva in ritardo.",
+        "Migliorato il recupero degli stati finanziari incoerenti. Quando occorre una scelta, OwlTracker mostra le modifiche proposte.",
+        "Rafforzati i controlli sulle modifiche concorrenti per proteggere saldi, movimenti e operazioni ancora da sincronizzare.",
+        "Migliorata l’affidabilità della sincronizzazione Windows nella riapertura di un archivio dopo una transazione annullata."
       ]
     }
   ]
