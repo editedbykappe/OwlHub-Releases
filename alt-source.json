@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "186",
+          "date": "2026-12-04",
+          "localizedDescription": "- Corretta la verifica dell’account durante l’accesso alla risoluzione dei conflitti di sincronizzazione su iOS.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.186/OwlHub-unsigned.ipa",
+          "size": 12817246,
+          "sha256": "ce999281c7d99091b192286b63eb553cb60f7997dbd05c0836c0c6faa4bdf40e",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "185",
           "date": "2026-12-03",
           "localizedDescription": "- Migliorata la gestione dei conflitti quando più dispositivi modificano gli stessi dati.\n- Su iOS puoi esaminare le modifiche locali e cloud, vedere l’effetto della scelta sul saldo e confermare o annullare la risoluzione.\n- Le modifiche effettuate offline vengono conservate anche quando la conferma di un’operazione precedente arriva in ritardo.\n- Migliorato il recupero degli stati finanziari incoerenti. Quando occorre una scelta, OwlTracker mostra le modifiche proposte.\n- Rafforzati i controlli sulle modifiche concorrenti per proteggere saldi, movimenti e operazioni ancora da sincronizzare.\n- Migliorata l’affidabilità della sincronizzazione Windows nella riapertura di un archivio dopo una transazione annullata.",
