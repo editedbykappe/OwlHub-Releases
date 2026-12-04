@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "187",
+          "date": "2026-12-04",
+          "localizedDescription": "- Corretta l’intermittenza visiva dell’elenco dei conflitti di sincronizzazione su iOS.\n- Migliorata la gestione delle anteprime quando le revisioni finanziarie cambiano.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.187/OwlHub-unsigned.ipa",
+          "size": 12817398,
+          "sha256": "70574218cd0ef1b0759c55fd08f30fed90a2a30d8090bcbcdd7a53da2a250c07",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "186",
           "date": "2026-12-04",
           "localizedDescription": "- Corretta la verifica dell’account durante l’accesso alla risoluzione dei conflitti di sincronizzazione su iOS.",
