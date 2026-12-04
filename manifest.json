@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 186,
-  "publishedAt": "2026-12-04T09:39:00.701Z",
-  "releaseNotes": "- Corretta la verifica dell’account durante l’accesso alla risoluzione dei conflitti di sincronizzazione su iOS.",
+  "buildNumber": 187,
+  "publishedAt": "2026-12-04T12:48:04.513Z",
+  "releaseNotes": "- Corretta l’intermittenza visiva dell’elenco dei conflitti di sincronizzazione su iOS.\n- Migliorata la gestione delle anteprime quando le revisioni finanziarie cambiano.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.186/OwlHub-4.2612.20.186-Windows-Setup.exe",
-    "sha256": "02769406977c9a78e0d4fbf60d788fa29d0664f7886f3c311ef6ef5af12758f4"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.187/OwlHub-4.2612.20.187-Windows-Setup.exe",
+    "sha256": "52112ec9b00a1d737a847527be8188f3cb11e31bea8d302b86abe3db7426fb1a"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.186/OwlHub-unsigned.ipa",
-    "sha256": "ce999281c7d99091b192286b63eb553cb60f7997dbd05c0836c0c6faa4bdf40e"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.187/OwlHub-unsigned.ipa",
+    "sha256": "70574218cd0ef1b0759c55fd08f30fed90a2a30d8090bcbcdd7a53da2a250c07"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,7 +18,8 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Corretta la verifica dell’account durante l’accesso alla risoluzione dei conflitti di sincronizzazione su iOS."
+        "Corretta l’intermittenza visiva dell’elenco dei conflitti di sincronizzazione su iOS.",
+        "Migliorata la gestione delle anteprime quando le revisioni finanziarie cambiano."
       ]
     }
   ]
