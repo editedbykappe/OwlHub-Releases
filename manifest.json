@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 187,
-  "publishedAt": "2026-12-04T12:48:04.513Z",
-  "releaseNotes": "- Corretta l’intermittenza visiva dell’elenco dei conflitti di sincronizzazione su iOS.\n- Migliorata la gestione delle anteprime quando le revisioni finanziarie cambiano.",
+  "buildNumber": 188,
+  "publishedAt": "2026-12-11T16:37:21.108Z",
+  "releaseNotes": "- Estesa la diagnostica dei conflitti di sincronizzazione.\n- Aggiunta la possibilità di copiare un riepilogo tecnico dei conflitti con identificatori pseudonimizzati.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.187/OwlHub-4.2612.20.187-Windows-Setup.exe",
-    "sha256": "52112ec9b00a1d737a847527be8188f3cb11e31bea8d302b86abe3db7426fb1a"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.188/OwlHub-4.2612.20.188-Windows-Setup.exe",
+    "sha256": "f172d01925ac37b47032037443948ab313444fcf4d06f5b1c7ed466b9c1fe8f0"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.187/OwlHub-unsigned.ipa",
-    "sha256": "70574218cd0ef1b0759c55fd08f30fed90a2a30d8090bcbcdd7a53da2a250c07"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.188/OwlHub-unsigned.ipa",
+    "sha256": "f8007a1f32ce9cda62dadb44db2cdc08bf864ebd8189e6e0e53dc24432c17e62"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,8 +18,8 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Corretta l’intermittenza visiva dell’elenco dei conflitti di sincronizzazione su iOS.",
-        "Migliorata la gestione delle anteprime quando le revisioni finanziarie cambiano."
+        "Estesa la diagnostica dei conflitti di sincronizzazione.",
+        "Aggiunta la possibilità di copiare un riepilogo tecnico dei conflitti con identificatori pseudonimizzati."
       ]
     }
   ]
