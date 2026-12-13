@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "189",
+          "date": "2026-12-12",
+          "localizedDescription": "- Aggiunto il recupero delle prove storiche di sincronizzazione dal journal locale.\n- Migliorata la riconciliazione delle ricevute legacy.\n- Corretta la gestione delle modifiche offline successive sullo stesso movimento.\n- Rafforzata la protezione dalle doppie risoluzioni.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.189/OwlHub-unsigned.ipa",
+          "size": 12844903,
+          "sha256": "5386e649ea78438c9a33d997e2e64a7de042d703a19912965079de928fbf9186",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "188",
           "date": "2026-12-11",
           "localizedDescription": "- Estesa la diagnostica dei conflitti di sincronizzazione.\n- Aggiunta la possibilità di copiare un riepilogo tecnico dei conflitti con identificatori pseudonimizzati.",
