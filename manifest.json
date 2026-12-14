@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 190,
-  "publishedAt": "2026-12-14T17:53:52.532Z",
-  "releaseNotes": "- Corretta la riconciliazione delle modifiche offline successive a un conflitto.\n- Migliorato il recupero delle decisioni già accettate dal server.\n- Corretti i blocchi di sincronizzazione causati da revisioni locali incompatibili.",
+  "buildNumber": 191,
+  "publishedAt": "2026-12-14T21:25:10.184Z",
+  "releaseNotes": "- Aggiunta una diagnostica avanzata dei problemi di sincronizzazione.\n- Migliorata l'identificazione dei controlli che impediscono la riconciliazione.\n- Aggiunta la copia del riepilogo diagnostico avanzato senza contenuti finanziari personali.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.190/OwlHub-4.2612.20.190-Windows-Setup.exe",
-    "sha256": "6aab461b6fa6f9c44e4d757d366431bbda361d214d7c88d699ad5fdb1492ff72"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.191/OwlHub-4.2612.20.191-Windows-Setup.exe",
+    "sha256": "a5acc6a12df7582338b662202a8972808fc4f17f2c52ac9be7c04e731d684fbc"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.190/OwlHub-unsigned.ipa",
-    "sha256": "f3ccb1efd8288f4651bbe20e0e60c6bc6687cb7d474646f889d87afe7d960965"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.191/OwlHub-unsigned.ipa",
+    "sha256": "4c7cd8e3ab7f9622f11e3f380b3f70dc4b635d8b579f9b9ee5ba423d202a3763"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,9 +18,9 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Corretta la riconciliazione delle modifiche offline successive a un conflitto.",
-        "Migliorato il recupero delle decisioni già accettate dal server.",
-        "Corretti i blocchi di sincronizzazione causati da revisioni locali incompatibili."
+        "Aggiunta una diagnostica avanzata dei problemi di sincronizzazione.",
+        "Migliorata l'identificazione dei controlli che impediscono la riconciliazione.",
+        "Aggiunta la copia del riepilogo diagnostico avanzato senza contenuti finanziari personali."
       ]
     }
   ]
