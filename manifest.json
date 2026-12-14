@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 189,
-  "publishedAt": "2026-12-12T16:33:47.741Z",
-  "releaseNotes": "- Aggiunto il recupero delle prove storiche di sincronizzazione dal journal locale.\n- Migliorata la riconciliazione delle ricevute legacy.\n- Corretta la gestione delle modifiche offline successive sullo stesso movimento.\n- Rafforzata la protezione dalle doppie risoluzioni.",
+  "buildNumber": 190,
+  "publishedAt": "2026-12-14T17:53:52.532Z",
+  "releaseNotes": "- Corretta la riconciliazione delle modifiche offline successive a un conflitto.\n- Migliorato il recupero delle decisioni già accettate dal server.\n- Corretti i blocchi di sincronizzazione causati da revisioni locali incompatibili.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.189/OwlHub-4.2612.20.189-Windows-Setup.exe",
-    "sha256": "168bed65e6f727cab5715e0ffef883132d47356b19457672ca7d3cf6c07e3834"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.190/OwlHub-4.2612.20.190-Windows-Setup.exe",
+    "sha256": "6aab461b6fa6f9c44e4d757d366431bbda361d214d7c88d699ad5fdb1492ff72"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.189/OwlHub-unsigned.ipa",
-    "sha256": "5386e649ea78438c9a33d997e2e64a7de042d703a19912965079de928fbf9186"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.190/OwlHub-unsigned.ipa",
+    "sha256": "f3ccb1efd8288f4651bbe20e0e60c6bc6687cb7d474646f889d87afe7d960965"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,10 +18,9 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Aggiunto il recupero delle prove storiche di sincronizzazione dal journal locale.",
-        "Migliorata la riconciliazione delle ricevute legacy.",
-        "Corretta la gestione delle modifiche offline successive sullo stesso movimento.",
-        "Rafforzata la protezione dalle doppie risoluzioni."
+        "Corretta la riconciliazione delle modifiche offline successive a un conflitto.",
+        "Migliorato il recupero delle decisioni già accettate dal server.",
+        "Corretti i blocchi di sincronizzazione causati da revisioni locali incompatibili."
       ]
     }
   ]
