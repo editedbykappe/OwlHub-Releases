@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "191",
+          "date": "2026-12-14",
+          "localizedDescription": "- Aggiunta una diagnostica avanzata dei problemi di sincronizzazione.\n- Migliorata l'identificazione dei controlli che impediscono la riconciliazione.\n- Aggiunta la copia del riepilogo diagnostico avanzato senza contenuti finanziari personali.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.191/OwlHub-unsigned.ipa",
+          "size": 12914862,
+          "sha256": "4c7cd8e3ab7f9622f11e3f380b3f70dc4b635d8b579f9b9ee5ba423d202a3763",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "190",
           "date": "2026-12-14",
           "localizedDescription": "- Corretta la riconciliazione delle modifiche offline successive a un conflitto.\n- Migliorato il recupero delle decisioni già accettate dal server.\n- Corretti i blocchi di sincronizzazione causati da revisioni locali incompatibili.",
