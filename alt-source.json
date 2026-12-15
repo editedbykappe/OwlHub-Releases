@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "192",
+          "date": "2026-12-15",
+          "localizedDescription": "- Migliorata la ricostruzione delle modifiche finanziarie successive ai conflitti.\n- Aggiunta la risoluzione esplicita delle ambiguità finanziarie recuperabili.\n- Rafforzate le protezioni sulle cancellazioni, sui ripristini e sulle operazioni aggregate.\n- Migliorata la riconciliazione delle decisioni già accettate dal server.\n- Rafforzata la protezione dai reinvii tardivi.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.192/OwlHub-unsigned.ipa",
+          "size": 13043610,
+          "sha256": "986f31f4b8f2f31cd59f34aa347537ff64732ed0711e1090ce652b18f08b5c05",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "191",
           "date": "2026-12-14",
           "localizedDescription": "- Aggiunta una diagnostica avanzata dei problemi di sincronizzazione.\n- Migliorata l'identificazione dei controlli che impediscono la riconciliazione.\n- Aggiunta la copia del riepilogo diagnostico avanzato senza contenuti finanziari personali.",
