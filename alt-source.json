@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "194",
+          "date": "2026-12-15",
+          "localizedDescription": "- Corretta la validazione del Tracker selezionato durante la riconciliazione straordinaria.\n- Corretta l'apertura del confronto finanziario quando il Tracker selezionato occupa una posizione diversa dalla prima nel MRU.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.194/OwlHub-unsigned.ipa",
+          "size": 13114449,
+          "sha256": "5d4b054eaa9734214fd501740e5a11cbaffb16d2eb476d341375a4f964c33b20",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "193",
           "date": "2026-12-15",
           "localizedDescription": "- Introdotta la riconciliazione straordinaria dello stato finanziario locale e cloud.\n- Aggiunta la review delle divergenze effettive con anteprima del risultato finanziario.\n- Migliorato il recupero delle operazioni legacy rimaste in conflitto.\n- Rafforzata la protezione contro applicazioni duplicate e reinvii tardivi.",
