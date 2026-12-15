@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 193,
-  "publishedAt": "2026-12-15T18:47:32.021Z",
-  "releaseNotes": "- Introdotta la riconciliazione straordinaria dello stato finanziario locale e cloud.\n- Aggiunta la review delle divergenze effettive con anteprima del risultato finanziario.\n- Migliorato il recupero delle operazioni legacy rimaste in conflitto.\n- Rafforzata la protezione contro applicazioni duplicate e reinvii tardivi.",
+  "buildNumber": 194,
+  "publishedAt": "2026-12-15T22:13:38.416Z",
+  "releaseNotes": "- Corretta la validazione del Tracker selezionato durante la riconciliazione straordinaria.\n- Corretta l'apertura del confronto finanziario quando il Tracker selezionato occupa una posizione diversa dalla prima nel MRU.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.193/OwlHub-4.2612.20.193-Windows-Setup.exe",
-    "sha256": "1cb01490ae17f571f67a2e01fdb9335842ad011371f2d39810b3f06eff346d58"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.194/OwlHub-4.2612.20.194-Windows-Setup.exe",
+    "sha256": "465b11e33da6b1c319a1ec04106e08a9a0c70998358d530e5d768daa32b5a0cb"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.193/OwlHub-unsigned.ipa",
-    "sha256": "bf8c7e2bc92b6336f62e219c8e2fbaad42ce18ed4dfca39d520fb3ee39d4ab3d"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.194/OwlHub-unsigned.ipa",
+    "sha256": "5d4b054eaa9734214fd501740e5a11cbaffb16d2eb476d341375a4f964c33b20"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,10 +18,8 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Introdotta la riconciliazione straordinaria dello stato finanziario locale e cloud.",
-        "Aggiunta la review delle divergenze effettive con anteprima del risultato finanziario.",
-        "Migliorato il recupero delle operazioni legacy rimaste in conflitto.",
-        "Rafforzata la protezione contro applicazioni duplicate e reinvii tardivi."
+        "Corretta la validazione del Tracker selezionato durante la riconciliazione straordinaria.",
+        "Corretta l'apertura del confronto finanziario quando il Tracker selezionato occupa una posizione diversa dalla prima nel MRU."
       ]
     }
   ]
