@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 191,
-  "publishedAt": "2026-12-14T21:25:10.184Z",
-  "releaseNotes": "- Aggiunta una diagnostica avanzata dei problemi di sincronizzazione.\n- Migliorata l'identificazione dei controlli che impediscono la riconciliazione.\n- Aggiunta la copia del riepilogo diagnostico avanzato senza contenuti finanziari personali.",
+  "buildNumber": 192,
+  "publishedAt": "2026-12-15T14:38:01.214Z",
+  "releaseNotes": "- Migliorata la ricostruzione delle modifiche finanziarie successive ai conflitti.\n- Aggiunta la risoluzione esplicita delle ambiguità finanziarie recuperabili.\n- Rafforzate le protezioni sulle cancellazioni, sui ripristini e sulle operazioni aggregate.\n- Migliorata la riconciliazione delle decisioni già accettate dal server.\n- Rafforzata la protezione dai reinvii tardivi.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.191/OwlHub-4.2612.20.191-Windows-Setup.exe",
-    "sha256": "a5acc6a12df7582338b662202a8972808fc4f17f2c52ac9be7c04e731d684fbc"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.192/OwlHub-4.2612.20.192-Windows-Setup.exe",
+    "sha256": "90b4b158bb9420c884248f7e9e76032347c277616e13a3e8afe0ae92b556e351"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.191/OwlHub-unsigned.ipa",
-    "sha256": "4c7cd8e3ab7f9622f11e3f380b3f70dc4b635d8b579f9b9ee5ba423d202a3763"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.192/OwlHub-unsigned.ipa",
+    "sha256": "986f31f4b8f2f31cd59f34aa347537ff64732ed0711e1090ce652b18f08b5c05"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,9 +18,11 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Aggiunta una diagnostica avanzata dei problemi di sincronizzazione.",
-        "Migliorata l'identificazione dei controlli che impediscono la riconciliazione.",
-        "Aggiunta la copia del riepilogo diagnostico avanzato senza contenuti finanziari personali."
+        "Migliorata la ricostruzione delle modifiche finanziarie successive ai conflitti.",
+        "Aggiunta la risoluzione esplicita delle ambiguità finanziarie recuperabili.",
+        "Rafforzate le protezioni sulle cancellazioni, sui ripristini e sulle operazioni aggregate.",
+        "Migliorata la riconciliazione delle decisioni già accettate dal server.",
+        "Rafforzata la protezione dai reinvii tardivi."
       ]
     }
   ]
