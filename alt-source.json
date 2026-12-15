@@ -15,6 +15,16 @@
       "versions": [
         {
           "version": "4.2612.20",
+          "buildVersion": "193",
+          "date": "2026-12-15",
+          "localizedDescription": "- Introdotta la riconciliazione straordinaria dello stato finanziario locale e cloud.\n- Aggiunta la review delle divergenze effettive con anteprima del risultato finanziario.\n- Migliorato il recupero delle operazioni legacy rimaste in conflitto.\n- Rafforzata la protezione contro applicazioni duplicate e reinvii tardivi.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.193/OwlHub-unsigned.ipa",
+          "size": 13114736,
+          "sha256": "bf8c7e2bc92b6336f62e219c8e2fbaad42ce18ed4dfca39d520fb3ee39d4ab3d",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "4.2612.20",
           "buildVersion": "192",
           "date": "2026-12-15",
           "localizedDescription": "- Migliorata la ricostruzione delle modifiche finanziarie successive ai conflitti.\n- Aggiunta la risoluzione esplicita delle ambiguità finanziarie recuperabili.\n- Rafforzate le protezioni sulle cancellazioni, sui ripristini e sulle operazioni aggregate.\n- Migliorata la riconciliazione delle decisioni già accettate dal server.\n- Rafforzata la protezione dai reinvii tardivi.",
