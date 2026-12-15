@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 192,
-  "publishedAt": "2026-12-15T14:38:01.214Z",
-  "releaseNotes": "- Migliorata la ricostruzione delle modifiche finanziarie successive ai conflitti.\n- Aggiunta la risoluzione esplicita delle ambiguità finanziarie recuperabili.\n- Rafforzate le protezioni sulle cancellazioni, sui ripristini e sulle operazioni aggregate.\n- Migliorata la riconciliazione delle decisioni già accettate dal server.\n- Rafforzata la protezione dai reinvii tardivi.",
+  "buildNumber": 193,
+  "publishedAt": "2026-12-15T18:47:32.021Z",
+  "releaseNotes": "- Introdotta la riconciliazione straordinaria dello stato finanziario locale e cloud.\n- Aggiunta la review delle divergenze effettive con anteprima del risultato finanziario.\n- Migliorato il recupero delle operazioni legacy rimaste in conflitto.\n- Rafforzata la protezione contro applicazioni duplicate e reinvii tardivi.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.192/OwlHub-4.2612.20.192-Windows-Setup.exe",
-    "sha256": "90b4b158bb9420c884248f7e9e76032347c277616e13a3e8afe0ae92b556e351"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.193/OwlHub-4.2612.20.193-Windows-Setup.exe",
+    "sha256": "1cb01490ae17f571f67a2e01fdb9335842ad011371f2d39810b3f06eff346d58"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.192/OwlHub-unsigned.ipa",
-    "sha256": "986f31f4b8f2f31cd59f34aa347537ff64732ed0711e1090ce652b18f08b5c05"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.193/OwlHub-unsigned.ipa",
+    "sha256": "bf8c7e2bc92b6336f62e219c8e2fbaad42ce18ed4dfca39d520fb3ee39d4ab3d"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,11 +18,10 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Migliorata la ricostruzione delle modifiche finanziarie successive ai conflitti.",
-        "Aggiunta la risoluzione esplicita delle ambiguità finanziarie recuperabili.",
-        "Rafforzate le protezioni sulle cancellazioni, sui ripristini e sulle operazioni aggregate.",
-        "Migliorata la riconciliazione delle decisioni già accettate dal server.",
-        "Rafforzata la protezione dai reinvii tardivi."
+        "Introdotta la riconciliazione straordinaria dello stato finanziario locale e cloud.",
+        "Aggiunta la review delle divergenze effettive con anteprima del risultato finanziario.",
+        "Migliorato il recupero delle operazioni legacy rimaste in conflitto.",
+        "Rafforzata la protezione contro applicazioni duplicate e reinvii tardivi."
       ]
     }
   ]
