@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "channel": "DEV",
+  "latestVersion": "4.2612.20",
+  "buildNumber": 195,
+  "publishedAt": "2026-12-16T21:31:21.631774+00:00",
+  "releaseNotes": "OwlHub Dev (OHD) 4.2612.20.195 è la prima versione per sviluppo e test. Si installa accanto a OwlHub Stable, che resta alla versione 194.\n\nOHD usa account, archivi e aggiornamenti separati. Su Windows scegli il setup OwlHub Dev. Su iOS aggiungi la fonte DEV a SideStore e mantieni il widget DEV. Per questa fase limita la prova alla prima installazione, senza importare dati personali.",
+  "windowsAppId": "OwlHub.Dev.editedbykappe",
+  "bundleIdentifier": "com.kapegufeto.owltracker.dev",
+  "widgetIdentifier": "com.kapegufeto.owltracker.dev.ModuleWidget",
+  "windows": {
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v4.2612.20.195-dev/OwlHub-Dev-4.2612.20.195-Windows-Setup.exe",
+    "sha256": "a5fc8fa962b769246c79349b47dcd34b7ff70691d6d1dadfff19287367666900"
+  },
+  "ios": {
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.195-dev/OwlHub-Dev-unsigned.ipa",
+    "sha256": "3b4fe6f80d7c0849a7685807d012ee69ce973261ddc84517808e5516fa1e4569"
+  },
+  "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/alt-source.json"
+}
