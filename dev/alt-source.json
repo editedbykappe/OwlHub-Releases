@@ -7,7 +7,7 @@
       "name": "OwlHub Dev",
       "bundleIdentifier": "com.kapegufeto.owltracker.dev",
       "developerName": "editedbykappe",
-      "localizedDescription": "OwlHub Dev (OHD) 4.2612.20.195 è la prima versione per sviluppo e test. Si installa accanto a OwlHub Stable, che resta alla versione 194.\n\nOHD usa account, archivi e aggiornamenti separati. Su Windows scegli il setup OwlHub Dev. Su iOS aggiungi la fonte DEV a SideStore e mantieni il widget DEV. Per questa fase limita la prova alla prima installazione, senza importare dati personali.",
+      "localizedDescription": "Corretta l’apertura di OwlTracker su Windows in OwlHub Dev.\nLe nuove inizializzazioni da backup V2 sul PC di registrazione conservano il nome scelto in DEV.\nGli archivi già inizializzati restano disponibili senza ripetere l’importazione. Per cambiare il nome usa Profilo in OwlHub Dev.",
       "iconURL": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/app-icon.png",
       "appPermissions": {
         "entitlements": [],
@@ -18,6 +18,16 @@
         }
       },
       "versions": [
+        {
+          "version": "4.2612.20",
+          "buildVersion": "196",
+          "date": "2026-12-16",
+          "localizedDescription": "Corretta l’apertura di OwlTracker su Windows in OwlHub Dev.\nLe nuove inizializzazioni da backup V2 sul PC di registrazione conservano il nome scelto in DEV.\nGli archivi già inizializzati restano disponibili senza ripetere l’importazione. Per cambiare il nome usa Profilo in OwlHub Dev.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.196-dev/OwlHub-Dev-unsigned.ipa",
+          "size": 13118056,
+          "sha256": "b109dd3fabb53b8eb2c00c294dd8343225b4a315766cfa7738fd7379e5e27f18",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "4.2612.20",
           "buildVersion": "195",
