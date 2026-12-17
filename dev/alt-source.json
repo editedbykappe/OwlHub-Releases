@@ -7,7 +7,7 @@
       "name": "OwlHub Dev",
       "bundleIdentifier": "com.kapegufeto.owltracker.dev",
       "developerName": "editedbykappe",
-      "localizedDescription": "Corretta l’apertura di OwlTracker su Windows in OwlHub Dev.\nLe nuove inizializzazioni da backup V2 sul PC di registrazione conservano il nome scelto in DEV.\nGli archivi già inizializzati restano disponibili senza ripetere l’importazione. Per cambiare il nome usa Profilo in OwlHub Dev.",
+      "localizedDescription": "OwlHub Dev 4.2612.20.197\n\nIl profilo globale sincronizza nome e avatar con OwlTracker. Migliorata la gestione delle modifiche offline, del ripristino dei backup e degli aggiornamenti su Windows e iOS.\n\nPer aggiornare dalla 196 usa il canale DEV. Non occorre ripetere l’importazione.",
       "iconURL": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/app-icon.png",
       "appPermissions": {
         "entitlements": [],
@@ -18,6 +18,16 @@
         }
       },
       "versions": [
+        {
+          "version": "4.2612.20",
+          "buildVersion": "197",
+          "date": "2026-12-17",
+          "localizedDescription": "OwlHub Dev 4.2612.20.197\n\nIl profilo globale sincronizza nome e avatar con OwlTracker. Migliorata la gestione delle modifiche offline, del ripristino dei backup e degli aggiornamenti su Windows e iOS.\n\nPer aggiornare dalla 196 usa il canale DEV. Non occorre ripetere l’importazione.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.197-dev/OwlHub-Dev-unsigned.ipa",
+          "size": 13133399,
+          "sha256": "bd6f870a5d0acc4dd9babcfa2826aee44d859d4bcb1d9db5b7b98eae2dac2269",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "4.2612.20",
           "buildVersion": "196",
