@@ -2,19 +2,19 @@
   "schemaVersion": 2,
   "channel": "DEV",
   "latestVersion": "4.2612.20",
-  "buildNumber": 196,
-  "publishedAt": "2026-12-16T23:00:53.670357+00:00",
-  "releaseNotes": "Corretta l’apertura di OwlTracker su Windows in OwlHub Dev.\nLe nuove inizializzazioni da backup V2 sul PC di registrazione conservano il nome scelto in DEV.\nGli archivi già inizializzati restano disponibili senza ripetere l’importazione. Per cambiare il nome usa Profilo in OwlHub Dev.",
+  "buildNumber": 197,
+  "publishedAt": "2026-12-17T18:17:39.488197+00:00",
+  "releaseNotes": "OwlHub Dev 4.2612.20.197\n\nIl profilo globale sincronizza nome e avatar con OwlTracker. Migliorata la gestione delle modifiche offline, del ripristino dei backup e degli aggiornamenti su Windows e iOS.\n\nPer aggiornare dalla 196 usa il canale DEV. Non occorre ripetere l’importazione.",
   "windowsAppId": "OwlHub.Dev.editedbykappe",
   "bundleIdentifier": "com.kapegufeto.owltracker.dev",
   "widgetIdentifier": "com.kapegufeto.owltracker.dev.ModuleWidget",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v4.2612.20.196-dev/OwlHub-Dev-4.2612.20.196-Windows-Setup.exe",
-    "sha256": "1cc4d0ad673a2b426084932d19fac03ddde8144ef6567253cf226c970d615abc"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v4.2612.20.197-dev/OwlHub-Dev-4.2612.20.197-Windows-Setup.exe",
+    "sha256": "4a50eaf0681005a6bc5e1fe206f497fa1ad837644fb2c516bef1a13bb4e535fc"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.196-dev/OwlHub-Dev-unsigned.ipa",
-    "sha256": "b109dd3fabb53b8eb2c00c294dd8343225b4a315766cfa7738fd7379e5e27f18"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.197-dev/OwlHub-Dev-unsigned.ipa",
+    "sha256": "bd6f870a5d0acc4dd9babcfa2826aee44d859d4bcb1d9db5b7b98eae2dac2269"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/alt-source.json"
 }
