@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "latestVersion": "4.2612.20",
-  "buildNumber": 194,
-  "publishedAt": "2026-12-15T22:13:38.416Z",
-  "releaseNotes": "- Corretta la validazione del Tracker selezionato durante la riconciliazione straordinaria.\n- Corretta l'apertura del confronto finanziario quando il Tracker selezionato occupa una posizione diversa dalla prima nel MRU.",
+  "buildNumber": 198,
+  "publishedAt": "2026-12-17T21:09:31.351Z",
+  "releaseNotes": "- Corretta una criticità che poteva causare la perdita di modifiche effettuate durante il ripristino di un backup su iPhone.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.194/OwlHub-4.2612.20.194-Windows-Setup.exe",
-    "sha256": "465b11e33da6b1c319a1ec04106e08a9a0c70998358d530e5d768daa32b5a0cb"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v4.2612.20.198/OwlHub-4.2612.20.198-Windows-Setup.exe",
+    "sha256": "c0d9e60a803c0efb95df5fef83da9a557552ad6ddd9d017dfe1de12c2c011276"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.194/OwlHub-unsigned.ipa",
-    "sha256": "5d4b054eaa9734214fd501740e5a11cbaffb16d2eb476d341375a4f964c33b20"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.198/OwlHub-unsigned.ipa",
+    "sha256": "b85b016422073e86a5526619893cbe1e83ba9964af09116ec268294040e34707"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
@@ -18,8 +18,7 @@
       "name": "OwlHub",
       "version": "4.2612.20",
       "changes": [
-        "Corretta la validazione del Tracker selezionato durante la riconciliazione straordinaria.",
-        "Corretta l'apertura del confronto finanziario quando il Tracker selezionato occupa una posizione diversa dalla prima nel MRU."
+        "Corretta una criticità che poteva causare la perdita di modifiche effettuate durante il ripristino di un backup su iPhone."
       ]
     }
   ]
