@@ -2,19 +2,19 @@
   "schemaVersion": 2,
   "channel": "DEV",
   "latestVersion": "4.2612.20",
-  "buildNumber": 199,
-  "publishedAt": "2026-12-19T03:10:12.823313+00:00",
-  "releaseNotes": "OwlHub Dev 4.2612.20.199\n\nIl refactoring dell’infrastruttura include correzioni interne e consolida la gestione del ciclo di vita dei moduli. Migliorata la gestione della riapertura dei moduli e del ritorno alla Home. Le richieste di apertura in sospeso vengono invalidate al cambio di account. Ottimizzato l’uso delle risorse e migliorata la diagnostica degli errori.\n\nPer aggiornare dalla 197 usa il canale DEV. Non occorre ripetere l’importazione.",
+  "buildNumber": 200,
+  "publishedAt": "2026-12-19T16:15:52.075398+00:00",
+  "releaseNotes": "OwlHub Dev 4.2612.20.200\n\nMigliorato il recupero della sessione su Windows dopo una rivalidazione. La Home rilegge il nome del profilo e attende la chiusura del processo precedente prima di riaprire OwlTracker. La verifica sul dispositivo resta da completare.",
   "windowsAppId": "OwlHub.Dev.editedbykappe",
   "bundleIdentifier": "com.kapegufeto.owltracker.dev",
   "widgetIdentifier": "com.kapegufeto.owltracker.dev.ModuleWidget",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v4.2612.20.199-dev/OwlHub-Dev-4.2612.20.199-Windows-Setup.exe",
-    "sha256": "55e89e0a2d750b32de0d3582cb33dd511e448b0db748bca675f6c019ecd4f091"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v4.2612.20.200-dev/OwlHub-Dev-4.2612.20.200-Windows-Setup.exe",
+    "sha256": "80cff5f45dafea3f54b9a81d9d5fd6e7ebf54fe542a8837bc3208f690e4fa901"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.199-dev/OwlHub-Dev-unsigned.ipa",
-    "sha256": "5c9804d7e61ab81dab25113afc05d365672e15f312a59eed12c097e2494ff45a"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.200-dev/OwlHub-Dev-unsigned.ipa",
+    "sha256": "d1c2ce9dc6286e33f8c06f3a4e8234830807d38a762e198de10e48bba353b8ff"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/alt-source.json"
 }
