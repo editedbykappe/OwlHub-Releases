@@ -7,7 +7,7 @@
       "name": "OwlHub Dev",
       "bundleIdentifier": "com.kapegufeto.owltracker.dev",
       "developerName": "editedbykappe",
-      "localizedDescription": "OwlHub Dev 4.2612.20.199\n\nIl refactoring dell’infrastruttura include correzioni interne e consolida la gestione del ciclo di vita dei moduli. Migliorata la gestione della riapertura dei moduli e del ritorno alla Home. Le richieste di apertura in sospeso vengono invalidate al cambio di account. Ottimizzato l’uso delle risorse e migliorata la diagnostica degli errori.\n\nPer aggiornare dalla 197 usa il canale DEV. Non occorre ripetere l’importazione.",
+      "localizedDescription": "OwlHub Dev 4.2612.20.200\n\nMigliorato il recupero della sessione su Windows dopo una rivalidazione. La Home rilegge il nome del profilo e attende la chiusura del processo precedente prima di riaprire OwlTracker. La verifica sul dispositivo resta da completare.",
       "iconURL": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/app-icon.png",
       "appPermissions": {
         "entitlements": [],
@@ -18,6 +18,16 @@
         }
       },
       "versions": [
+        {
+          "version": "4.2612.20",
+          "buildVersion": "200",
+          "date": "2026-12-19",
+          "localizedDescription": "OwlHub Dev 4.2612.20.200\n\nMigliorato il recupero della sessione su Windows dopo una rivalidazione. La Home rilegge il nome del profilo e attende la chiusura del processo precedente prima di riaprire OwlTracker. La verifica sul dispositivo resta da completare.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.200-dev/OwlHub-Dev-unsigned.ipa",
+          "size": 13143226,
+          "sha256": "d1c2ce9dc6286e33f8c06f3a4e8234830807d38a762e198de10e48bba353b8ff",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "4.2612.20",
           "buildVersion": "199",
