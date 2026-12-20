@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
   "channel": "DEV",
-  "latestVersion": "4.2612.20",
-  "buildNumber": 200,
-  "publishedAt": "2026-12-19T16:15:52.075398+00:00",
-  "releaseNotes": "OwlHub Dev 4.2612.20.200\n\nMigliorato il recupero della sessione su Windows dopo una rivalidazione. La Home rilegge il nome del profilo e attende la chiusura del processo precedente prima di riaprire OwlTracker. La verifica sul dispositivo resta da completare.",
+  "latestVersion": "5.2612.21",
+  "buildNumber": 201,
+  "publishedAt": "2026-12-20T04:55:09.148991+00:00",
+  "releaseNotes": "OwlHub Dev 5.2612.21.201\n\nCandidata OwlHub 5 con OwlTracker 4.2612.160. Verifica dell’aggiornamento dalla DEV 200, della continuità della sessione e dei dati locali su Windows e iPhone. Canale DEV separato da Stable.",
   "windowsAppId": "OwlHub.Dev.editedbykappe",
   "bundleIdentifier": "com.kapegufeto.owltracker.dev",
   "widgetIdentifier": "com.kapegufeto.owltracker.dev.ModuleWidget",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v4.2612.20.200-dev/OwlHub-Dev-4.2612.20.200-Windows-Setup.exe",
-    "sha256": "80cff5f45dafea3f54b9a81d9d5fd6e7ebf54fe542a8837bc3208f690e4fa901"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v5.2612.21.201-dev/OwlHub-Dev-5.2612.21.201-Windows-Setup.exe",
+    "sha256": "dbd6f18181df3ec0a51f4262b4eceb80c244507d5b17115652611df1266d0ea3"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v4.2612.20.200-dev/OwlHub-Dev-unsigned.ipa",
-    "sha256": "d1c2ce9dc6286e33f8c06f3a4e8234830807d38a762e198de10e48bba353b8ff"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.201-dev/OwlHub-Dev-unsigned.ipa",
+    "sha256": "9414225225d4644012b10fa4cfa76aeb45308627d790a1f423c3b5eab23406f8"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/alt-source.json"
 }
