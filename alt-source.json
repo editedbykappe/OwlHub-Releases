@@ -14,6 +14,16 @@
       "category": "finance",
       "versions": [
         {
+          "version": "5.2612.21",
+          "buildVersion": "202",
+          "date": "2026-12-20",
+          "localizedDescription": "## OwlHub 5.2612.21\n\n- Riorganizzata l’infrastruttura che gestisce i moduli e prepara l’integrazione di quelli futuri.\n- Su Windows, la Home e OwlTracker mantengono la sessione e il profilo quando torni dall’area di notifica. Riaprendo OwlTracker ritrovi la vista precedente.\n- Ridotte le copie in memoria durante la lettura di messaggi di grandi dimensioni tra i processi Windows.\n- Migliorate la gestione degli errori e la diagnostica delle interruzioni di sessione e sincronizzazione.\n\n## OwlTracker 4.2612.160\n\n- Rafforzati i controlli di integrità delle modifiche locali e delle operazioni ancora da sincronizzare.\n- Quando una conferma di sincronizzazione arriva in ritardo, OwlTracker conserva le modifiche successive e aggiorna il saldo in base ai dati salvati.\n- Mantenute le protezioni delle modifiche locali durante il ripristino di un backup su iPhone.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.202/OwlHub-unsigned.ipa",
+          "size": 13142817,
+          "sha256": "f65b15c048e53abb57f076623c30476ab848031b813db19e086bc5bd19c19bd3",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "4.2612.20",
           "buildVersion": "198",
           "date": "2026-12-17",
