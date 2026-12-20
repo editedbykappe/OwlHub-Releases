@@ -7,7 +7,7 @@
       "name": "OwlHub Dev",
       "bundleIdentifier": "com.kapegufeto.owltracker.dev",
       "developerName": "editedbykappe",
-      "localizedDescription": "OwlHub Dev 4.2612.20.200\n\nMigliorato il recupero della sessione su Windows dopo una rivalidazione. La Home rilegge il nome del profilo e attende la chiusura del processo precedente prima di riaprire OwlTracker. La verifica sul dispositivo resta da completare.",
+      "localizedDescription": "OwlHub Dev 5.2612.21.201\n\nCandidata OwlHub 5 con OwlTracker 4.2612.160. Verifica dell’aggiornamento dalla DEV 200, della continuità della sessione e dei dati locali su Windows e iPhone. Canale DEV separato da Stable.",
       "iconURL": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/app-icon.png",
       "appPermissions": {
         "entitlements": [],
@@ -18,6 +18,16 @@
         }
       },
       "versions": [
+        {
+          "version": "5.2612.21",
+          "buildVersion": "201",
+          "date": "2026-12-20",
+          "localizedDescription": "OwlHub Dev 5.2612.21.201\n\nCandidata OwlHub 5 con OwlTracker 4.2612.160. Verifica dell’aggiornamento dalla DEV 200, della continuità della sessione e dei dati locali su Windows e iPhone. Canale DEV separato da Stable.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.201-dev/OwlHub-Dev-unsigned.ipa",
+          "size": 13143191,
+          "sha256": "9414225225d4644012b10fa4cfa76aeb45308627d790a1f423c3b5eab23406f8",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "4.2612.20",
           "buildVersion": "200",
