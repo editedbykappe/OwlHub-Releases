@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "channel": "DEV",
   "latestVersion": "5.2612.21",
-  "buildNumber": 205,
+  "buildNumber": 207,
   "components": [
     {
       "name": "OwlTracker",
@@ -13,25 +13,25 @@
         "Corretti i colori delle variazioni percentuali delle uscite mensili e annuali nelle statistiche.",
         "Stabilizzata l’animazione di apertura della selezione categorie su iOS.",
         "Uniformate le dimensioni del selettore TOTALE / MEDIA nelle statistiche dei Tracker.",
-        "Stabilizzate le posizioni di date e movimenti nel passaggio tra ENTRATE e USCITE.",
+        "Nel passaggio tra ENTRATE e USCITE la Home conserva il riferimento alle date visibili senza far scorrere le voci in verticale.",
         "Limitata la dissolvenza del cambio mese alle caselle del calendario dei Tracker.",
         "Nel periodo personalizzato la prima data di inizio viene applicata al tocco. Le modifiche successive richiedono conferma e si possono annullare.",
         "Il grafico del periodo personalizzato mostra l’andamento giornaliero anche oltre 31 giorni."
       ]
     }
   ],
-  "publishedAt": "2026-12-27T22:04:57.772667+00:00",
-  "releaseNotes": "OwlTracker 5.2612.162\n\n- Uniformate le dimensioni dei pulsanti e dei controlli su Windows e iOS.\n- Ridotta l’altezza del pulsante CONFIGURA RIPETIZIONE su iPhone.\n- Corretti i colori delle variazioni percentuali delle uscite mensili e annuali nelle statistiche.\n- Stabilizzata l’animazione di apertura della selezione categorie su iOS.\n- Uniformate le dimensioni del selettore TOTALE / MEDIA nelle statistiche dei Tracker.\n- Stabilizzate le posizioni di date e movimenti nel passaggio tra ENTRATE e USCITE.\n- Limitata la dissolvenza del cambio mese alle caselle del calendario dei Tracker.\n- Nel periodo personalizzato la prima data di inizio viene applicata al tocco. Le modifiche successive richiedono conferma e si possono annullare.\n- Il grafico del periodo personalizzato mostra l’andamento giornaliero anche oltre 31 giorni.",
+  "publishedAt": "2026-12-27T22:40:16.100171+00:00",
+  "releaseNotes": "OwlTracker 5.2612.162\n\n- Uniformate le dimensioni dei pulsanti e dei controlli su Windows e iOS.\n- Ridotta l’altezza del pulsante CONFIGURA RIPETIZIONE su iPhone.\n- Corretti i colori delle variazioni percentuali delle uscite mensili e annuali nelle statistiche.\n- Stabilizzata l’animazione di apertura della selezione categorie su iOS.\n- Uniformate le dimensioni del selettore TOTALE / MEDIA nelle statistiche dei Tracker.\n- Nel passaggio tra ENTRATE e USCITE la Home conserva il riferimento alle date visibili senza far scorrere le voci in verticale.\n- Limitata la dissolvenza del cambio mese alle caselle del calendario dei Tracker.\n- Nel periodo personalizzato la prima data di inizio viene applicata al tocco. Le modifiche successive richiedono conferma e si possono annullare.\n- Il grafico del periodo personalizzato mostra l’andamento giornaliero anche oltre 31 giorni.",
   "windowsAppId": "OwlHub.Dev.editedbykappe",
   "bundleIdentifier": "com.kapegufeto.owltracker.dev",
   "widgetIdentifier": "com.kapegufeto.owltracker.dev.ModuleWidget",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v5.2612.21.205-dev/OwlHub-Dev-5.2612.21.205-Windows-Setup.exe",
-    "sha256": "89ca98ecaccddec5d8c3ec408939593fcb7c3bb518c875eec249885ca4cd5f6b"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v5.2612.21.207-dev/OwlHub-Dev-5.2612.21.207-Windows-Setup.exe",
+    "sha256": "bffb73ef394a2f76afd6d974a580a99e5f16551a617d026ef38bb4cb774ca320"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.205-dev/OwlHub-Dev-unsigned.ipa",
-    "sha256": "a38dfdeb0b3a2007313cbc9a13dd86b9daab1fe325527789a1235079111ac603"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.207-dev/OwlHub-Dev-unsigned.ipa",
+    "sha256": "ef169b83c99cf21fc7e77e89c3fe4df5ca102f5a3b186072cc217b0456f381a9"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/alt-source.json"
 }
