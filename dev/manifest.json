@@ -2,19 +2,31 @@
   "schemaVersion": 2,
   "channel": "DEV",
   "latestVersion": "5.2612.21",
-  "buildNumber": 201,
-  "publishedAt": "2026-12-20T04:55:09.148991+00:00",
-  "releaseNotes": "OwlHub Dev 5.2612.21.201\n\nCandidata OwlHub 5 con OwlTracker 4.2612.160. Verifica dell’aggiornamento dalla DEV 200, della continuità della sessione e dei dati locali su Windows e iPhone. Canale DEV separato da Stable.",
+  "buildNumber": 203,
+  "components": [
+    {
+      "name": "OwlTracker",
+      "version": "5.2612.161",
+      "changes": [
+        "Uniformate le dimensioni dei pulsanti e dei controlli su Windows e iOS.",
+        "Ridotta l’altezza del pulsante CONFIGURA RIPETIZIONE su iPhone.",
+        "Corretti i colori delle variazioni percentuali delle uscite mensili e annuali nelle statistiche.",
+        "Stabilizzata l’animazione di apertura della selezione categorie su iOS."
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-27T21:08:57.149976+00:00",
+  "releaseNotes": "OwlTracker 5.2612.161\n\n- Uniformate le dimensioni dei pulsanti e dei controlli su Windows e iOS.\n- Ridotta l’altezza del pulsante CONFIGURA RIPETIZIONE su iPhone.\n- Corretti i colori delle variazioni percentuali delle uscite mensili e annuali nelle statistiche.\n- Stabilizzata l’animazione di apertura della selezione categorie su iOS.",
   "windowsAppId": "OwlHub.Dev.editedbykappe",
   "bundleIdentifier": "com.kapegufeto.owltracker.dev",
   "widgetIdentifier": "com.kapegufeto.owltracker.dev.ModuleWidget",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v5.2612.21.201-dev/OwlHub-Dev-5.2612.21.201-Windows-Setup.exe",
-    "sha256": "dbd6f18181df3ec0a51f4262b4eceb80c244507d5b17115652611df1266d0ea3"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/artifacts/v5.2612.21.203-dev/OwlHub-Dev-5.2612.21.203-Windows-Setup.exe",
+    "sha256": "bb102b422b71a6a78ffff989fde6ffa9f70a769747b2b9205ec526c4fa51e607"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.201-dev/OwlHub-Dev-unsigned.ipa",
-    "sha256": "9414225225d4644012b10fa4cfa76aeb45308627d790a1f423c3b5eab23406f8"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.203-dev/OwlHub-Dev-unsigned.ipa",
+    "sha256": "1adcc4d618f653c282772ab71a873fa4b3896b32b492649fda3749bacb55c99e"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/dev/alt-source.json"
 }
