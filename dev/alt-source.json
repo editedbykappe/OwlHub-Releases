@@ -7,7 +7,7 @@
       "name": "OwlHub Dev",
       "bundleIdentifier": "com.kapegufeto.owltracker.dev",
       "developerName": "editedbykappe",
-      "localizedDescription": "OwlHub Dev 5.2612.21.201\n\nCandidata OwlHub 5 con OwlTracker 4.2612.160. Verifica dell’aggiornamento dalla DEV 200, della continuità della sessione e dei dati locali su Windows e iPhone. Canale DEV separato da Stable.",
+      "localizedDescription": "OwlTracker 5.2612.161\n\n- Uniformate le dimensioni dei pulsanti e dei controlli su Windows e iOS.\n- Ridotta l’altezza del pulsante CONFIGURA RIPETIZIONE su iPhone.\n- Corretti i colori delle variazioni percentuali delle uscite mensili e annuali nelle statistiche.\n- Stabilizzata l’animazione di apertura della selezione categorie su iOS.",
       "iconURL": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/app-icon.png",
       "appPermissions": {
         "entitlements": [],
@@ -18,6 +18,16 @@
         }
       },
       "versions": [
+        {
+          "version": "5.2612.21",
+          "buildVersion": "203",
+          "date": "2026-12-27",
+          "localizedDescription": "OwlTracker 5.2612.161\n\n- Uniformate le dimensioni dei pulsanti e dei controlli su Windows e iOS.\n- Ridotta l’altezza del pulsante CONFIGURA RIPETIZIONE su iPhone.\n- Corretti i colori delle variazioni percentuali delle uscite mensili e annuali nelle statistiche.\n- Stabilizzata l’animazione di apertura della selezione categorie su iOS.",
+          "downloadURL": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.203-dev/OwlHub-Dev-unsigned.ipa",
+          "size": 13151966,
+          "sha256": "1adcc4d618f653c282772ab71a873fa4b3896b32b492649fda3749bacb55c99e",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "5.2612.21",
           "buildVersion": "201",
