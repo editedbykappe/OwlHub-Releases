@@ -1,36 +1,32 @@
 {
   "schemaVersion": 1,
   "latestVersion": "5.2612.21",
-  "buildNumber": 202,
-  "publishedAt": "2026-12-20T20:14:17.072765+00:00",
-  "releaseNotes": "## OwlHub 5.2612.21\n\n- Riorganizzata l’infrastruttura che gestisce i moduli e prepara l’integrazione di quelli futuri.\n- Su Windows, la Home e OwlTracker mantengono la sessione e il profilo quando torni dall’area di notifica. Riaprendo OwlTracker ritrovi la vista precedente.\n- Ridotte le copie in memoria durante la lettura di messaggi di grandi dimensioni tra i processi Windows.\n- Migliorate la gestione degli errori e la diagnostica delle interruzioni di sessione e sincronizzazione.\n\n## OwlTracker 4.2612.160\n\n- Rafforzati i controlli di integrità delle modifiche locali e delle operazioni ancora da sincronizzare.\n- Quando una conferma di sincronizzazione arriva in ritardo, OwlTracker conserva le modifiche successive e aggiorna il saldo in base ai dati salvati.\n- Mantenute le protezioni delle modifiche locali durante il ripristino di un backup su iPhone.",
+  "buildNumber": 210,
+  "publishedAt": "2026-12-28T00:02:59.715218+00:00",
+  "releaseNotes": "## OwlTracker 5.2612.162\n\n- Centralizzate le dimensioni dei pulsanti e dei controlli per renderle uniformi su Windows e iOS.\n- Ridotta l’altezza del pulsante CONFIGURA RIPETIZIONE su iPhone.\n- Corretti i colori delle variazioni percentuali delle uscite mensili e annuali nelle statistiche.\n- Stabilizzata l’animazione di apertura della selezione categorie su iOS.\n- Uniformate le dimensioni del selettore TOTALE / MEDIA nelle statistiche dei Tracker.\n- Passando tra ENTRATE e USCITE, la lista completa del mese si posiziona sulla data corrispondente o su quella disponibile più vicina. Le righe compaiono senza salti verticali e i giorni senza movimenti non creano schermate vuote.\n- Al cambio del mese, la dissolvenza interessa solo le caselle del calendario dei Tracker.\n- Nel periodo personalizzato la prima data di inizio viene applicata al tocco. Le modifiche successive richiedono conferma e si possono annullare.\n- Il grafico del periodo personalizzato mostra l’andamento giornaliero anche oltre 31 giorni.",
   "windows": {
-    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v5.2612.21.202/OwlHub-5.2612.21.202-Windows-Setup.exe",
-    "sha256": "4d72e368f89875630fa183ae6a50c1f38c3d93dd03c20626e07ae89327cd717a"
+    "url": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/artifacts/v5.2612.21.210/OwlHub-5.2612.21.210-Windows-Setup.exe",
+    "sha256": "73351d085a591c150b5ac2bb48b067bf3a285ab996f62a2b0216e6c91aec7e3e"
   },
   "ios": {
-    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.202/OwlHub-unsigned.ipa",
-    "sha256": "f65b15c048e53abb57f076623c30476ab848031b813db19e086bc5bd19c19bd3"
+    "ipaUrl": "https://github.com/editedbykappe/OwlHub-Releases/releases/download/v5.2612.21.210/OwlHub-unsigned.ipa",
+    "sha256": "64570b558422a78a7837f3f621de6f6f39405eccbce9a81229179d8e4727203d"
   },
   "altSourceUrl": "https://raw.githubusercontent.com/editedbykappe/OwlHub-Releases/main/alt-source.json",
   "components": [
     {
-      "name": "OwlHub",
-      "version": "5.2612.21",
-      "changes": [
-        "Riorganizzata l’infrastruttura che gestisce i moduli e prepara l’integrazione di quelli futuri.",
-        "Su Windows, la Home e OwlTracker mantengono la sessione e il profilo quando torni dall’area di notifica. Riaprendo OwlTracker ritrovi la vista precedente.",
-        "Ridotte le copie in memoria durante la lettura di messaggi di grandi dimensioni tra i processi Windows.",
-        "Migliorate la gestione degli errori e la diagnostica delle interruzioni di sessione e sincronizzazione."
-      ]
-    },
-    {
       "name": "OwlTracker",
-      "version": "4.2612.160",
+      "version": "5.2612.162",
       "changes": [
-        "Rafforzati i controlli di integrità delle modifiche locali e delle operazioni ancora da sincronizzare.",
-        "Quando una conferma di sincronizzazione arriva in ritardo, OwlTracker conserva le modifiche successive e aggiorna il saldo in base ai dati salvati.",
-        "Mantenute le protezioni delle modifiche locali durante il ripristino di un backup su iPhone."
+        "Centralizzate le dimensioni dei pulsanti e dei controlli per renderle uniformi su Windows e iOS.",
+        "Ridotta l’altezza del pulsante CONFIGURA RIPETIZIONE su iPhone.",
+        "Corretti i colori delle variazioni percentuali delle uscite mensili e annuali nelle statistiche.",
+        "Stabilizzata l’animazione di apertura della selezione categorie su iOS.",
+        "Uniformate le dimensioni del selettore TOTALE / MEDIA nelle statistiche dei Tracker.",
+        "Passando tra ENTRATE e USCITE, la lista completa del mese si posiziona sulla data corrispondente o su quella disponibile più vicina. Le righe compaiono senza salti verticali e i giorni senza movimenti non creano schermate vuote.",
+        "Al cambio del mese, la dissolvenza interessa solo le caselle del calendario dei Tracker.",
+        "Nel periodo personalizzato la prima data di inizio viene applicata al tocco. Le modifiche successive richiedono conferma e si possono annullare.",
+        "Il grafico del periodo personalizzato mostra l’andamento giornaliero anche oltre 31 giorni."
       ]
     }
   ]
